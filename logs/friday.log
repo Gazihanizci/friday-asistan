@@ -1,0 +1,857 @@
+[2026-05-28 23:03:55] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:03:55] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:03:55] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:03:55] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:05:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:05:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:05:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:05:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:05:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:05:04] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:05:04] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:05:04] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:05:04] [INFO] [friday] [database_manager.py:25]: Varsayılan iş akışları (WorkflowRules) veritabanına ekleniyor...
+[2026-05-28 23:05:04] [INFO] [friday] [database_manager.py:40]: Varsayılan uzun vadeli hafıza kayıtları ekleniyor...
+[2026-05-28 23:05:04] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:05:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:05:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:05:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:05:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:05:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:05:39] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:05:39] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:05:39] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:05:39] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:06:03] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:06:03] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:06:03] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:06:03] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:06:03] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:06:04] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:06:04] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:06:04] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:06:04] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:07:35] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:07:35] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:07:35] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:07:35] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:07:35] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:07:35] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:07:35] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:07:35] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:07:35] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:08:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:08:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:08:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:08:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:08:04] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:08:04] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:08:04] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:08:04] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:08:04] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:08:59] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:08:59] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:08:59] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:08:59] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:08:59] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:08:59] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:08:59] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:08:59] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:08:59] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:09:47] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:09:47] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:09:47] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:09:47] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:09:47] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:09:47] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:09:47] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:09:47] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:09:47] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:09:47] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:09:47] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:09:47] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:09:47] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:09:47] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:09:47] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:09:47] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:09:58] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:10:08] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:10:19] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:10:29] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:10:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:10:39] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:10:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:10:49] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:10:49] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:10:49] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:10:52] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:10:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:10:59] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:11:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:11:09] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:11:19] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:11:29] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:11:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:11:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:11:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:12:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:12:19] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:12:29] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:12:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:12:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:12:49] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:13:00] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:13:10] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:13:20] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:13:21] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'çalışma ortamımı hazırla'
+[2026-05-28 23:13:21] [INFO] [friday] [planner_bridge.py:12]: İş akışı köprüsü tetikleniyor. Tetikleyici: çalışma ortamımı hazırla
+[2026-05-28 23:13:21] [INFO] [friday] [planner.py:25]: Eşleşen iş akışı kuralı bulundu: Çalışma Ortamı Hazırlama
+[2026-05-28 23:13:21] [INFO] [friday] [executor.py:19]: Görev grafiği (TaskGraph) yürütülüyor...
+[2026-05-28 23:13:21] [INFO] [friday] [executor.py:32]: Yürütülüyor: GitHub web sitesini aç
+[2026-05-28 23:13:21] [INFO] [friday] [registry.py:37]: Araç çalıştırılıyor: browser_open parametreler: {'url': 'https://github.com'}
+[2026-05-28 23:13:21] [INFO] [friday] [registry.py:40]: Araç çalıştırılması başarılı: browser_open
+[2026-05-28 23:13:21] [INFO] [friday] [executor.py:58]: Başarılı: GitHub web sitesini aç
+[2026-05-28 23:13:22] [INFO] [friday] [executor.py:32]: Yürütülüyor: Ses seviyesini %40 olarak ayarla
+[2026-05-28 23:13:22] [ERROR] [friday] [executor.py:72]: Araç bulunamadı: volume_control
+[2026-05-28 23:13:22] [ERROR] [friday] [executor.py:26]: Döngüsel bağımlılık veya çözülemeyen düğüm oluştu!
+[2026-05-28 23:13:22] [INFO] [friday] [executor.py:106]: Görev grafiği yürütülmesi kısmen başarısız oldu veya durduruldu.
+[2026-05-28 23:13:30] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:13:40] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:13:40] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:13:50] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:14:00] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:14:00] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:14:10] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:14:20] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:14:23] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:14:23] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:14:23] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:14:23] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:14:58] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:14:58] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:14:58] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:14:58] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:14:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:14:58] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:14:58] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:14:58] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:14:58] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:14:59] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:14:59] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:14:59] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:14:59] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:14:59] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:14:59] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:14:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:14:59] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:15:01] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:15:08] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'dizin listele: .'
+[2026-05-28 23:15:08] [INFO] [friday] [intent_detector.py:46]: Niyet anlaşılamadı. Varsayılan niyet atanıyor: unknown. Metin: dizin listele: .
+[2026-05-28 23:15:08] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {}
+[2026-05-28 23:15:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:15:19] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'google.com aç'
+[2026-05-28 23:15:19] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: browser_open (Güven: 0.56)
+[2026-05-28 23:15:19] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'engine': 'google', 'search_query': 'google.com'}
+[2026-05-28 23:15:19] [INFO] [friday] [tool_matcher.py:27]: Niyet 'browser_open' için 'browser_open' aracı eşleştirildi.
+[2026-05-28 23:15:20] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:15:30] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:15:40] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:15:40] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:15:44] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'ses kıs'
+[2026-05-28 23:15:44] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: volume_control (Güven: 0.62)
+[2026-05-28 23:15:44] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'get'}
+[2026-05-28 23:15:50] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:15:56] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'ses 100 yap'
+[2026-05-28 23:15:56] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: volume_control (Güven: 0.62)
+[2026-05-28 23:15:56] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'set', 'level': 100}
+[2026-05-28 23:16:00] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:16:11] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:16:21] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:16:28] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'çalışma ortamımı hazırla'
+[2026-05-28 23:16:28] [INFO] [friday] [planner_bridge.py:12]: İş akışı köprüsü tetikleniyor. Tetikleyici: çalışma ortamımı hazırla
+[2026-05-28 23:16:28] [INFO] [friday] [planner.py:25]: Eşleşen iş akışı kuralı bulundu: Çalışma Ortamı Hazırlama
+[2026-05-28 23:16:28] [INFO] [friday] [executor.py:19]: Görev grafiği (TaskGraph) yürütülüyor...
+[2026-05-28 23:16:28] [INFO] [friday] [executor.py:32]: Yürütülüyor: GitHub web sitesini aç
+[2026-05-28 23:16:28] [INFO] [friday] [registry.py:37]: Araç çalıştırılıyor: browser_open parametreler: {'url': 'https://github.com'}
+[2026-05-28 23:16:29] [INFO] [friday] [registry.py:40]: Araç çalıştırılması başarılı: browser_open
+[2026-05-28 23:16:29] [INFO] [friday] [executor.py:58]: Başarılı: GitHub web sitesini aç
+[2026-05-28 23:16:29] [INFO] [friday] [executor.py:32]: Yürütülüyor: Ses seviyesini %40 olarak ayarla
+[2026-05-28 23:16:29] [ERROR] [friday] [executor.py:72]: Araç bulunamadı: volume_control
+[2026-05-28 23:16:30] [ERROR] [friday] [executor.py:26]: Döngüsel bağımlılık veya çözülemeyen düğüm oluştu!
+[2026-05-28 23:16:30] [INFO] [friday] [executor.py:106]: Görev grafiği yürütülmesi kısmen başarısız oldu veya durduruldu.
+[2026-05-28 23:16:31] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'dizin listele: .'
+[2026-05-28 23:16:31] [INFO] [friday] [intent_detector.py:46]: Niyet anlaşılamadı. Varsayılan niyet atanıyor: unknown. Metin: dizin listele: .
+[2026-05-28 23:16:31] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {}
+[2026-05-28 23:16:31] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:16:32] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'sesi 40 yap'
+[2026-05-28 23:16:32] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: volume_control (Güven: 0.62)
+[2026-05-28 23:16:32] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'set', 'level': 40}
+[2026-05-28 23:16:41] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:16:43] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'ses 0'
+[2026-05-28 23:16:43] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: volume_control (Güven: 0.62)
+[2026-05-28 23:16:43] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'set', 'level': 0}
+[2026-05-28 23:16:51] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:17:02] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:17:12] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:17:22] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:17:25] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:17:25] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:17:25] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:17:25] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:21:42] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:21:42] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:21:42] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:21:42] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:21:42] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:21:42] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:21:42] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:21:42] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:21:42] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:21:43] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:21:43] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:21:43] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:21:43] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:21:43] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:21:43] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:21:43] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:21:43] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:21:43] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:21:43] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:21:43] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:21:43] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:21:43] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:21:43] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:21:43] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:21:43] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:21:43] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:21:45] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:21:48] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:21:51] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:21:51] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:21:53] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:21:59] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:21:59] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:21:59] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:22:02] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:22:03] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:22:13] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:22:16] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'sesi 100 yap'
+[2026-05-28 23:22:16] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: volume_control (Güven: 0.62)
+[2026-05-28 23:22:16] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'set', 'level': 100}
+[2026-05-28 23:22:23] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:22:23] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:22:33] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:22:33] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:22:43] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:22:54] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:23:04] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:23:14] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:23:14] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:23:24] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:23:30] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'vscode aç'
+[2026-05-28 23:23:30] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:23:30] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project'}
+[2026-05-28 23:23:30] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:23:30] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: 7438ec1f-4371-4ce8-b924-230547bf5405) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project'}
+[2026-05-28 23:23:30] [WARNING] [friday] [confirmation_layer.py:47]: Websocket onay callback kayıtlı değil.
+[2026-05-28 23:23:34] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:23:44] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:23:55] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:24:05] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:24:13] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:24:13] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:24:13] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:24:13] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:24:14] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:24:14] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:24:14] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:24:14] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:24:14] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:24:14] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:24:14] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:24:14] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:24:14] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:24:14] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:24:14] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:24:14] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:24:14] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:24:14] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:24:14] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:24:14] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:24:14] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:24:16] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:24:16] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:24:22] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'tarayıcıda youtube a.'
+[2026-05-28 23:24:22] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: browser_open (Güven: 0.67)
+[2026-05-28 23:24:22] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'engine': 'youtube', 'search_query': 'tyıcıda youtube a.'}
+[2026-05-28 23:24:22] [INFO] [friday] [tool_matcher.py:27]: Niyet 'browser_open' için 'browser_open' aracı eşleştirildi.
+[2026-05-28 23:24:24] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:24:35] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:24:35] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:24:45] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:24:55] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:25:00] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:25:00] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:25:00] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:25:00] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:25:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:25:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:25:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:25:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:25:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:25:01] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:25:01] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:25:01] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:25:01] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:25:01] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:25:01] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:25:01] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:25:01] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:25:01] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:25:01] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:25:01] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:25:03] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:25:03] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:25:11] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:25:21] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:25:31] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:25:39] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:25:39] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:25:39] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:25:39] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:25:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:25:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:25:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:25:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:25:39] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:25:39] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:25:40] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:25:40] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:25:40] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:25:40] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:25:40] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:25:40] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:25:40] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:25:40] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:25:40] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:25:40] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:25:40] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:25:42] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:25:42] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:25:50] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:25:57] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:25:57] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:25:57] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:25:57] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:25:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:25:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:25:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:25:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:25:58] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:25:58] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:25:58] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:25:58] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:25:58] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:25:58] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:25:58] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:25:58] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:25:58] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:25:58] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:25:58] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:25:58] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:26:00] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:26:00] [INFO] [friday] [connection_manager.py:17]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:26:08] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:26:08] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:26:18] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:26:28] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:26:38] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:26:42] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'dizin listele: .'
+[2026-05-28 23:26:42] [INFO] [friday] [intent_detector.py:46]: Niyet anlaşılamadı. Varsayılan niyet atanıyor: unknown. Metin: dizin listele: .
+[2026-05-28 23:26:42] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {}
+[2026-05-28 23:26:47] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'dizin listele: .'
+[2026-05-28 23:26:47] [INFO] [friday] [intent_detector.py:46]: Niyet anlaşılamadı. Varsayılan niyet atanıyor: unknown. Metin: dizin listele: .
+[2026-05-28 23:26:47] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {}
+[2026-05-28 23:26:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:26:55] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'sesi 100 yap'
+[2026-05-28 23:26:55] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: volume_control (Güven: 0.62)
+[2026-05-28 23:26:55] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'set', 'level': 100}
+[2026-05-28 23:26:55] [INFO] [friday] [tool_matcher.py:27]: Niyet 'volume_control' için 'volume_set' aracı eşleştirildi.
+[2026-05-28 23:26:55] [INFO] [friday] [volume_tool.py:72]: Windows ses seviyesi ayarlandı: %100
+[2026-05-28 23:26:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:27:08] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'taraycıda youtube aç'
+[2026-05-28 23:27:08] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: browser_open (Güven: 0.61)
+[2026-05-28 23:27:08] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'engine': 'youtube', 'search_query': 'tycıda youtube'}
+[2026-05-28 23:27:08] [INFO] [friday] [tool_matcher.py:27]: Niyet 'browser_open' için 'browser_open' aracı eşleştirildi.
+[2026-05-28 23:27:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:27:19] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:27:29] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:27:30] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'vscode aç'
+[2026-05-28 23:27:30] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:27:30] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project'}
+[2026-05-28 23:27:30] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:27:30] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: 4daa0eb7-d71d-450b-8889-3ae250d21f3c) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project'}
+[2026-05-28 23:27:30] [WARNING] [friday] [confirmation_layer.py:47]: Websocket onay callback kayıtlı değil.
+[2026-05-28 23:27:40] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:27:50] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:27:50] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:28:00] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:28:00] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:28:00] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'sesi 0'
+[2026-05-28 23:28:00] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: volume_control (Güven: 0.62)
+[2026-05-28 23:28:00] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'set', 'level': 0}
+[2026-05-28 23:28:00] [INFO] [friday] [tool_matcher.py:27]: Niyet 'volume_control' için 'volume_set' aracı eşleştirildi.
+[2026-05-28 23:28:00] [INFO] [friday] [volume_tool.py:72]: Windows ses seviyesi ayarlandı: %0
+[2026-05-28 23:28:01] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:28:01] [INFO] [friday] [connection_manager.py:22]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:28:01] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:28:01] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:28:02] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:28:02] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:28:02] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:28:02] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:28:02] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:28:02] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:28:02] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:28:02] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:28:02] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:28:02] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:28:02] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:28:02] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:28:02] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:28:02] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:28:02] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:28:02] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:28:04] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:28:04] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:28:12] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:28:12] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:28:22] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:28:23] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:28:23] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:28:23] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:28:23] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:28:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:28:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:28:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:28:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:28:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:28:24] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:28:24] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:28:24] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:28:24] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:28:24] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:28:24] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:28:24] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:28:24] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:28:24] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:28:24] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:28:24] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:28:27] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:28:27] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:28:34] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:28:44] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:28:54] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:29:04] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:29:06] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'vscode aç'
+[2026-05-28 23:29:07] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:29:07] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project'}
+[2026-05-28 23:29:07] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:29:07] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: 90196153-b412-4a29-89ea-550db50f1a8f) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project'}
+[2026-05-28 23:29:07] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: 90196153-b412-4a29-89ea-550db50f1a8f)
+[2026-05-28 23:29:10] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=None, command=None
+[2026-05-28 23:29:14] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:29:14] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:29:25] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:29:35] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:29:35] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:29:45] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:29:55] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:30:05] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:30:15] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:30:15] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:30:25] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:30:35] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:30:46] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:30:56] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:31:06] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:31:16] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:31:18] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: '"vscode aç C:\Users\gazih\Desktop\friday"'
+[2026-05-28 23:31:18] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:31:18] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\friday"'}
+[2026-05-28 23:31:18] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:31:18] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: d8fa17df-463e-4055-a920-1f6f9b395922) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\friday"'}
+[2026-05-28 23:31:18] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: d8fa17df-463e-4055-a920-1f6f9b395922)
+[2026-05-28 23:31:23] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=C:\Users\gazih\Desktop\friday", command=None
+[2026-05-28 23:31:26] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:31:36] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:31:46] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:31:46] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:31:56] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:01] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:32:01] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:32:01] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:32:01] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:32:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:32:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:32:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:32:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:32:01] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:32:01] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:32:01] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:32:01] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:32:01] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:32:01] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:32:01] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:32:01] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:32:01] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:32:01] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:32:01] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:32:01] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:05] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:32:05] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:32:12] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:23] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:23] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:32:23] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:32:24] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:32:24] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:32:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:32:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:32:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:32:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:32:24] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:32:25] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:32:25] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:32:25] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:32:25] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:32:25] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:32:25] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:32:25] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:32:25] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:32:25] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:32:25] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:32:25] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:26] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:32:27] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:32:35] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:45] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:55] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:32:58] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'vscode aç C:\Users\gazih\Desktop\friday'
+[2026-05-28 23:32:58] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:32:58] [INFO] [friday] [entity_extractor.py:101]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\friday'}
+[2026-05-28 23:32:58] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:32:58] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: b223e65f-a581-4468-a6b9-5bb65201b8f8) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\friday'}
+[2026-05-28 23:32:58] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: b223e65f-a581-4468-a6b9-5bb65201b8f8)
+[2026-05-28 23:32:59] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=C:\Users\gazih\Desktop\friday, command=None
+[2026-05-28 23:33:06] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:33:17] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:33:27] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:33:27] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:33:37] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:33:45] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:33:45] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:33:45] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:33:45] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:33:46] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:33:46] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:33:46] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:33:46] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:33:46] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:33:46] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:33:46] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:33:46] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:33:46] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:33:46] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:33:46] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:33:46] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:33:46] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:33:46] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:33:46] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:33:46] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:33:48] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:33:48] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:33:56] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:06] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:10] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:34:10] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:34:10] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:34:10] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:34:10] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:34:10] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:34:10] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:34:10] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:34:10] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:34:11] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:34:11] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:34:11] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:34:11] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:34:11] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:34:11] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:34:11] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:34:11] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:34:11] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:34:11] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:34:11] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:13] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:34:13] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:34:22] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:22] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:34:23] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'youtube aç'
+[2026-05-28 23:34:23] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: browser_open (Güven: 0.56)
+[2026-05-28 23:34:23] [INFO] [friday] [entity_extractor.py:107]: Nesne/Parametre çıkarma tamamlandı: {'engine': 'youtube', 'search_query': 'youtube'}
+[2026-05-28 23:34:23] [INFO] [friday] [tool_matcher.py:27]: Niyet 'browser_open' için 'browser_open' aracı eşleştirildi.
+[2026-05-28 23:34:32] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:32] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:34:37] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:34:37] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:34:38] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:34:38] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:34:38] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:34:38] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:34:38] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:34:38] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:34:38] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:34:38] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:34:38] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:34:38] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:34:39] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:34:39] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:34:39] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:34:39] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:34:39] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:34:39] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:34:39] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:34:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:40] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:34:40] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:34:41] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'https://www.youtube.com/watch?v=b_YHE4Sx-08&pp=ygUHeW91dHViZQ%3D%3Dhttps://www.youtube.com/watch?v=b_YHE4Sx-08&pp=ygUHeW91dHViZQ%3D%3D aç'
+[2026-05-28 23:34:41] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: browser_open (Güven: 0.56)
+[2026-05-28 23:34:41] [INFO] [friday] [entity_extractor.py:107]: Nesne/Parametre çıkarma tamamlandı: {'engine': 'youtube', 'search_query': 'https://www.youtube.com/watch?v=b_YHE4Sx-08&pp=ygUHeW91dHViZQ%3D%3Dhttps://www.youtube.com/watch?v=b_YHE4Sx-08&pp=ygUHeW91dHViZQ%3D%3D'}
+[2026-05-28 23:34:41] [INFO] [friday] [tool_matcher.py:27]: Niyet 'browser_open' için 'browser_open' aracı eşleştirildi.
+[2026-05-28 23:34:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:34:59] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:35:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:35:11] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'C:\Users\gazih\Downloads klasörünü aç'
+[2026-05-28 23:35:11] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: file_management (Güven: 0.58)
+[2026-05-28 23:35:11] [INFO] [friday] [entity_extractor.py:107]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open', 'path': 'C:\\Users\\gazih\\Downloads'}
+[2026-05-28 23:35:11] [INFO] [friday] [tool_matcher.py:27]: Niyet 'file_management' için 'file_operation' aracı eşleştirildi.
+[2026-05-28 23:35:19] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:35:19] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:35:29] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:35:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:35:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:35:52] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'C:\Users\gazih\Downloads\gazihan_cv.pdf (9).pdf aç'
+[2026-05-28 23:35:52] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: file_management (Güven: 0.58)
+[2026-05-28 23:35:52] [INFO] [friday] [entity_extractor.py:107]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open', 'path': 'C:\\Users\\gazih\\Downloads\\gazihan_cv.pdf'}
+[2026-05-28 23:35:52] [INFO] [friday] [tool_matcher.py:27]: Niyet 'file_management' için 'file_operation' aracı eşleştirildi.
+[2026-05-28 23:35:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:36:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:36:09] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:36:19] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:36:19] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:36:29] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:36:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:36:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:36:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:37:03] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'C:\Users\gazih\Desktop\BTK\3. Proje\flow vscode aç'
+[2026-05-28 23:37:03] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:37:03] [INFO] [friday] [entity_extractor.py:107]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3.'}
+[2026-05-28 23:37:03] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:37:03] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: 48eb11d6-865f-4b04-81e8-a872816a7ddc) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3.'}
+[2026-05-28 23:37:03] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: 48eb11d6-865f-4b04-81e8-a872816a7ddc)
+[2026-05-28 23:37:05] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=C:\Users\gazih\Desktop\BTK\3., command=None
+[2026-05-28 23:37:10] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:37:20] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:37:30] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:37:40] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:37:49] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:37:49] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:37:49] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:37:49] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:37:50] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:37:50] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:37:50] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:37:50] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:37:50] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:37:50] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:37:50] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:37:50] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:37:50] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:37:50] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:37:50] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:37:50] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:37:50] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:37:50] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:37:50] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:37:50] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:37:52] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:37:52] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:38:01] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:38:11] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:38:21] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:38:24] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'C:\Users\gazih\Desktop\BTK\3. Proje\flow vscode aç'
+[2026-05-28 23:38:24] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:38:24] [INFO] [friday] [entity_extractor.py:128]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:38:24] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:38:24] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: ca5fbcb3-21f4-435d-8da1-0039e8e28ec1) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:38:24] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: ca5fbcb3-21f4-435d-8da1-0039e8e28ec1)
+[2026-05-28 23:38:26] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=C:\Users\gazih\Desktop\BTK\3. Proje\flow, command=None
+[2026-05-28 23:38:31] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:38:42] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:38:53] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:39:03] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:39:13] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:39:23] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:39:33] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:39:36] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:39:36] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:39:36] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:39:36] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:39:37] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:39:37] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:39:37] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:39:37] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:39:37] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:39:37] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:39:37] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:39:37] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:39:37] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:39:37] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:39:37] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:39:37] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:39:37] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:39:37] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:39:37] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:39:37] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:39:37] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:39:39] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:39:39] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:39:47] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:39:57] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:40:07] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:40:07] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:40:09] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'C:\Users\gazih\Desktop\BTK\3. Proje\flow vscode aç'
+[2026-05-28 23:40:09] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:40:09] [INFO] [friday] [entity_extractor.py:128]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:40:09] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:40:09] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: a51876ce-a811-41b7-a8d6-77545ebfd9da) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:40:09] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: a51876ce-a811-41b7-a8d6-77545ebfd9da)
+[2026-05-28 23:40:10] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=C:\Users\gazih\Desktop\BTK\3. Proje\flow, command=None
+[2026-05-28 23:40:18] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:40:28] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:40:28] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:40:38] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:40:48] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:40:48] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:40:58] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:41:08] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:41:18] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:41:18] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:41:28] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:41:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:41:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:41:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:42:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:42:09] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:42:19] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:42:29] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:42:40] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:42:40] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Hatırlatıcı - 15 dakika sonra planlanan geliştirici toplantısı başlıyor.
+[2026-05-28 23:42:50] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:43:00] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:43:10] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:43:20] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:43:20] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Sistem Sağlığı - Geliştirici yerel sunucusu (npm run dev) başarıyla ayakta.
+[2026-05-28 23:43:29] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'C:\Users\gazih\Desktop\BTK\3. Proje\flow vscode aç'
+[2026-05-28 23:43:29] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:43:29] [INFO] [friday] [entity_extractor.py:128]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:43:29] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:43:29] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: dbfb5bcd-14e7-4a18-90c7-0490d0b16344) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:43:29] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: dbfb5bcd-14e7-4a18-90c7-0490d0b16344)
+[2026-05-28 23:43:30] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=C:\Users\gazih\Desktop\BTK\3. Proje\flow, command=None
+[2026-05-28 23:43:30] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:43:38] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:43:38] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:43:38] [INFO] [friday] [main.py:57]: FRIDAY sunucu kapatılıyor...
+[2026-05-28 23:43:38] [INFO] [friday] [scheduler.py:37]: Arka plan zamanlayıcı durduruldu.
+[2026-05-28 23:45:17] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:45:17] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:45:17] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:45:17] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:45:17] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:45:17] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:45:17] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:45:17] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:45:17] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:45:18] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: browser_open (Yetki: LOW)
+[2026-05-28 23:45:18] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: volume_set (Yetki: LOW)
+[2026-05-28 23:45:18] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: system_command (Yetki: HIGH)
+[2026-05-28 23:45:18] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: file_operation (Yetki: MEDIUM)
+[2026-05-28 23:45:18] [INFO] [friday] [registry.py:13]: Araç başarıyla kaydedildi: developer_control (Yetki: HIGH)
+[2026-05-28 23:45:18] [INFO] [friday] [session.py:12]: Veritabanı bağlantısı kuruluyor: sqlite:///C:/Users/gazih/Desktop/friday/data/friday.db
+[2026-05-28 23:45:18] [INFO] [friday] [database_manager.py:13]: Veritabanı tabloları oluşturuluyor...
+[2026-05-28 23:45:18] [INFO] [friday] [database_manager.py:15]: Veritabanı tabloları başarıyla oluşturuldu.
+[2026-05-28 23:45:18] [INFO] [friday] [database_manager.py:61]: Veritabanı tohumlaması (seeding) tamamlandı.
+[2026-05-28 23:45:18] [INFO] [friday] [main.py:45]: FRIDAY sunucu başlatılıyor...
+[2026-05-28 23:45:18] [INFO] [friday] [system_monitor_agent.py:30]: SystemMonitorAgent arka plan görevi başlatıldı.
+[2026-05-28 23:45:18] [INFO] [friday] [system_monitor_agent.py:82]: register_system_monitor tamamlandı.
+[2026-05-28 23:45:18] [INFO] [friday] [scheduler.py:21]: Zamanlanmış iş eklendi: 'Proaktif Bildirim Ajanı' (Aralık: 10 sn)
+[2026-05-28 23:45:18] [INFO] [friday] [scheduler.py:33]: Arka plan zamanlayıcı (Scheduler) başlatıldı.
+[2026-05-28 23:45:18] [INFO] [friday] [main.py:53]: FRIDAY başarıyla hazırlandı ve çalışıyor.
+[2026-05-28 23:45:18] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:45:19] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:45:23] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:45:28] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:45:28] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:45:37] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 1
+[2026-05-28 23:45:37] [INFO] [friday] [connection_manager.py:33]: WebSocket bağlantısı kapandı. Kalan Aktif: 0
+[2026-05-28 23:45:37] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 1
+[2026-05-28 23:45:39] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:45:40] [INFO] [friday] [connection_manager.py:28]: Yeni WebSocket bağlantısı kuruldu. Toplam Aktif: 2
+[2026-05-28 23:45:49] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:45:59] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:46:07] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'C:\Users\gazih\Desktop\BTK\3. Proje\flow vscode aç'
+[2026-05-28 23:46:07] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:46:07] [INFO] [friday] [entity_extractor.py:128]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:46:07] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:46:07] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: a81b0ba4-8f36-46f6-9272-1cc896016f67) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project', 'project_path': 'C:\\Users\\gazih\\Desktop\\BTK\\3. Proje\\flow'}
+[2026-05-28 23:46:07] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: a81b0ba4-8f36-46f6-9272-1cc896016f67)
+[2026-05-28 23:46:08] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=C:\Users\gazih\Desktop\BTK\3. Proje\flow, command=None
+[2026-05-28 23:46:09] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:46:20] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:46:30] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:46:30] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: E-posta Bildirimi - Proje yöneticisinden yeni bir e-posta aldınız: 'Haftalık Rapor Revizyonu'
+[2026-05-28 23:46:40] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:46:50] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:47:00] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:47:03] [INFO] [friday] [coordinator.py:24]: Komut işleme başladı: 'vscode kapat'
+[2026-05-28 23:47:03] [INFO] [friday] [intent_detector.py:49]: Niyet tespit edildi: developer_control (Güven: 0.56)
+[2026-05-28 23:47:03] [INFO] [friday] [entity_extractor.py:128]: Nesne/Parametre çıkarma tamamlandı: {'action': 'open_project'}
+[2026-05-28 23:47:03] [INFO] [friday] [tool_matcher.py:27]: Niyet 'developer_control' için 'developer_control' aracı eşleştirildi.
+[2026-05-28 23:47:03] [INFO] [friday] [confirmation_layer.py:31]: Onay bekleniyor (ID: 94ce16ee-617a-45be-8bb4-4e0c7dabfd50) [Callback-based]: developer_control - 'developer_control' aracı çalıştırılmak üzere. Parametreler: {'action': 'open_project'}
+[2026-05-28 23:47:03] [INFO] [friday] [connection_manager.py:22]: WebSocket ile onay isteği yayınlanıyor (ID: 94ce16ee-617a-45be-8bb4-4e0c7dabfd50)
+[2026-05-28 23:47:06] [INFO] [friday] [developer_tool.py:45]: DeveloperTool çalıştırılıyor: action=open_project, project_path=None, command=None
+[2026-05-28 23:47:10] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:47:21] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
+[2026-05-28 23:47:21] [INFO] [friday] [reminder_agent.py:22]: Proaktif Ajan Bildirimi: Haber Başlığı - Yapay Zeka teknolojilerinde bugün: Yerel LLM'lerin performansı %20 arttı.
+[2026-05-28 23:47:31] [DEBUG] [friday] [scheduler.py:45]: Zamanlanmış iş tetikleniyor: 'Proaktif Bildirim Ajanı'
